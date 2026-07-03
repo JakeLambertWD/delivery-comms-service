@@ -1,0 +1,26 @@
+## Vite
+dist/
+.vite/
+
+## Node
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+## Environment
+.env
+.env.local
+.env.*.local
+
+## Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
